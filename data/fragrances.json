@@ -1,0 +1,272 @@
+[
+  {
+    "id": "rose",
+    "num": "01",
+    "name": "Rose Noir",
+    "family": "Floral",
+    "accent": "#8A0B1A",
+    "glow": "#E0485C",
+    "liquid": "#6E0716",
+    "tagline": "A garden that only opens after midnight.",
+    "story": "Velvet petals, darkened to the colour of old wine, rest in a cold mist. Jasmine breathes through them, and musk keeps the memory on skin long after the room has emptied.",
+    "mood": [
+      "Dark romance",
+      "Velvet",
+      "Midnight mist"
+    ],
+    "notes": [
+      {
+        "tier": "Top",
+        "name": "Rose Petals",
+        "share": 42,
+        "feel": "Plush, wine-dark, dewed"
+      },
+      {
+        "tier": "Heart",
+        "name": "Jasmine",
+        "share": 33,
+        "feel": "Luminous and nocturnal"
+      },
+      {
+        "tier": "Base",
+        "name": "Musk",
+        "share": 25,
+        "feel": "Warm skin, soft shadow"
+      }
+    ],
+    "character": [
+      {
+        "label": "Intensity",
+        "value": 82
+      },
+      {
+        "label": "Sillage",
+        "value": 74
+      },
+      {
+        "label": "Longevity",
+        "value": 80
+      }
+    ],
+    "price": {
+      "50": 145,
+      "100": 215
+    }
+  },
+  {
+    "id": "ocean",
+    "num": "02",
+    "name": "Ocean Blue",
+    "family": "Aquatic",
+    "accent": "#0A3C6E",
+    "glow": "#3FC6E8",
+    "liquid": "#06619A",
+    "tagline": "Written beyond the line of the horizon.",
+    "story": "Cold spray breaks over bright bergamot. A salt-swept heart carries the open water inland, until deep cedar brings you, slowly, back to shore.",
+    "mood": [
+      "Horizon",
+      "Cold spray",
+      "Salt air"
+    ],
+    "notes": [
+      {
+        "tier": "Top",
+        "name": "Bergamot",
+        "share": 36,
+        "feel": "Sharp light on water"
+      },
+      {
+        "tier": "Heart",
+        "name": "Sea Salt",
+        "share": 34,
+        "feel": "Mineral, wind-cut"
+      },
+      {
+        "tier": "Base",
+        "name": "Cedarwood",
+        "share": 30,
+        "feel": "Dry, deep, driftwood"
+      }
+    ],
+    "character": [
+      {
+        "label": "Intensity",
+        "value": 58
+      },
+      {
+        "label": "Sillage",
+        "value": 66
+      },
+      {
+        "label": "Longevity",
+        "value": 62
+      }
+    ],
+    "price": {
+      "50": 135,
+      "100": 205
+    }
+  },
+  {
+    "id": "vanilla",
+    "num": "03",
+    "name": "Vanilla Silk",
+    "family": "Gourmand",
+    "accent": "#D8B26E",
+    "glow": "#F4D595",
+    "liquid": "#C68F3E",
+    "tagline": "Golden warmth, worn like a second skin.",
+    "story": "Bourbon vanilla spins into threads of sugar. Cashmere folds around it, and powdered amber settles over everything with the softness of late afternoon.",
+    "mood": [
+      "Spun sugar",
+      "Raw silk",
+      "Soft gold"
+    ],
+    "notes": [
+      {
+        "tier": "Top",
+        "name": "Bourbon Vanilla",
+        "share": 44,
+        "feel": "Dark pod, burnt sugar"
+      },
+      {
+        "tier": "Heart",
+        "name": "Cashmere",
+        "share": 28,
+        "feel": "Powdered softness"
+      },
+      {
+        "tier": "Base",
+        "name": "Amber",
+        "share": 28,
+        "feel": "Honeyed glow"
+      }
+    ],
+    "character": [
+      {
+        "label": "Intensity",
+        "value": 70
+      },
+      {
+        "label": "Sillage",
+        "value": 60
+      },
+      {
+        "label": "Longevity",
+        "value": 85
+      }
+    ],
+    "price": {
+      "50": 140,
+      "100": 210
+    }
+  },
+  {
+    "id": "forest",
+    "num": "04",
+    "name": "Wild Forest",
+    "family": "Green Aromatic",
+    "accent": "#1B4D3E",
+    "glow": "#5FCB9C",
+    "liquid": "#14573F",
+    "tagline": "Nature without a single boundary.",
+    "story": "Rain gathers on broad leaves and falls into green tea. Beneath, patchouli turns the earth, and vetiver rises from moss that has never been walked on.",
+    "mood": [
+      "Rainfall",
+      "Wet leaves",
+      "Moss"
+    ],
+    "notes": [
+      {
+        "tier": "Top",
+        "name": "Green Tea",
+        "share": 34,
+        "feel": "Rain-rinsed, crisp"
+      },
+      {
+        "tier": "Heart",
+        "name": "Patchouli",
+        "share": 36,
+        "feel": "Turned earth"
+      },
+      {
+        "tier": "Base",
+        "name": "Vetiver",
+        "share": 30,
+        "feel": "Smoked roots, moss"
+      }
+    ],
+    "character": [
+      {
+        "label": "Intensity",
+        "value": 66
+      },
+      {
+        "label": "Sillage",
+        "value": 58
+      },
+      {
+        "label": "Longevity",
+        "value": 72
+      }
+    ],
+    "price": {
+      "50": 135,
+      "100": 205
+    }
+  },
+  {
+    "id": "midnight",
+    "num": "05",
+    "name": "Midnight",
+    "family": "Amber Oriental",
+    "accent": "#3B1443",
+    "glow": "#B069D6",
+    "liquid": "#3C0E55",
+    "tagline": "Everything the dark has not yet told.",
+    "story": "Black orchid unfolds among violet shadows. Incense curls toward an unseen ceiling, and amber burns low and slow, until morning is only a rumour.",
+    "mood": [
+      "Mystery",
+      "Incense",
+      "Slow glow"
+    ],
+    "notes": [
+      {
+        "tier": "Top",
+        "name": "Black Orchid",
+        "share": 38,
+        "feel": "Inky violet bloom"
+      },
+      {
+        "tier": "Heart",
+        "name": "Incense",
+        "share": 32,
+        "feel": "Curling resin smoke"
+      },
+      {
+        "tier": "Base",
+        "name": "Amber",
+        "share": 30,
+        "feel": "Low, long ember"
+      }
+    ],
+    "character": [
+      {
+        "label": "Intensity",
+        "value": 92
+      },
+      {
+        "label": "Sillage",
+        "value": 86
+      },
+      {
+        "label": "Longevity",
+        "value": 94
+      }
+    ],
+    "price": {
+      "50": 160,
+      "100": 235
+    }
+  }
+]

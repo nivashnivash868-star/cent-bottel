@@ -1,0 +1,20 @@
+[
+  {
+    "id": "discovery",
+    "name": "The Five Worlds",
+    "detail": "All five fragrances in 10ml travel flacons",
+    "price": 120
+  },
+  {
+    "id": "nocturne",
+    "name": "Nocturne Duo",
+    "detail": "Rose Noir and Midnight, 50ml each",
+    "price": 275
+  },
+  {
+    "id": "daybreak",
+    "name": "Daybreak Duo",
+    "detail": "Ocean Blue and Wild Forest, 50ml each",
+    "price": 245
+  }
+]

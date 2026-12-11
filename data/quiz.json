@@ -1,0 +1,71 @@
+[
+  {
+    "q": "Which hour is yours?",
+    "a": [
+      [
+        "First light",
+        "ocean",
+        "forest"
+      ],
+      [
+        "Golden afternoon",
+        "vanilla",
+        "rose"
+      ],
+      [
+        "Blue dusk",
+        "rose",
+        "ocean"
+      ],
+      [
+        "Past midnight",
+        "midnight",
+        "rose"
+      ]
+    ]
+  },
+  {
+    "q": "Where do you disappear to?",
+    "a": [
+      [
+        "An open coastline",
+        "ocean"
+      ],
+      [
+        "A forest after rain",
+        "forest"
+      ],
+      [
+        "A candlelit room",
+        "vanilla",
+        "midnight"
+      ],
+      [
+        "A walled garden",
+        "rose"
+      ]
+    ]
+  },
+  {
+    "q": "What should linger after you leave?",
+    "a": [
+      [
+        "Warmth",
+        "vanilla"
+      ],
+      [
+        "Freshness",
+        "ocean",
+        "forest"
+      ],
+      [
+        "Romance",
+        "rose"
+      ],
+      [
+        "A question",
+        "midnight"
+      ]
+    ]
+  }
+]
